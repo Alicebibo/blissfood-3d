@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@900&display=swap">
+<style>
+  *{margin:0;box-sizing:border-box}
+  body{width:1200px;height:630px;overflow:hidden;font-family:"Noto Sans TC",sans-serif;position:relative;
+    background:radial-gradient(130% 120% at 50% 12%, #fcefd0 0%, #f3dca6 54%, #e6bd71 100%);}
+  .topband{position:absolute;top:0;left:0;right:0;height:16px;background:linear-gradient(90deg,#9a1d16,#d8452f,#9a1d16);}
+  .frame{position:absolute;inset:22px;border:3px solid rgba(154,45,30,.35);border-radius:22px;}
+  .lantern{position:absolute;width:74px;height:88px;border-radius:50%/45%;background:radial-gradient(circle at 40% 34%,#ea4b3b,#be231a);box-shadow:0 10px 22px rgba(0,0,0,.18);}
+  .lantern:before,.lantern:after{content:"";position:absolute;left:19px;right:19px;height:8px;background:#e7b64f;border-radius:2px}
+  .lantern:before{top:9px}.lantern:after{bottom:9px}
+  .lantern i{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);width:4px;height:16px;background:#c9983a}
+  .l1{top:52px;left:312px}.l2{top:52px;right:312px}
+  .mama{position:absolute;left:48px;bottom:0;height:540px;filter:drop-shadow(0 12px 18px rgba(80,40,10,.28))}
+  .foods{position:absolute;right:34px;bottom:40px;display:flex;flex-direction:column;align-items:center}
+  .foods img{filter:drop-shadow(0 12px 16px rgba(80,40,10,.24))}
+  .yf{width:286px}.jj{width:282px;margin-top:-18px}
+  .center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:600px}
+  .kicker{display:inline-block;background:#b2201a;color:#fde3c0;font-weight:700;font-size:25px;letter-spacing:4px;border-radius:999px;padding:9px 28px;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+  h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:124px;color:#8a2318;letter-spacing:10px;margin:24px 0 12px;text-shadow:0 4px 0 #ecc77f,0 10px 24px rgba(0,0,0,.2)}
+  .sub{font-size:33px;font-weight:700;color:#7a4a1f;letter-spacing:5px}
+  .chips{display:flex;gap:16px;justify-content:center;margin-top:28px}
+  .chips span{font-size:26px;font-weight:900;color:#fde3c0;background:linear-gradient(180deg,#d8452f,#a3261a);border:2px solid #e9c27a;border-radius:999px;padding:10px 28px;box-shadow:0 6px 14px rgba(0,0,0,.22)}
+</style></head><body>
+  <div class="topband"></div>
+  <div class="frame"></div>
+  <div class="lantern l1"><i></i></div><div class="lantern l2"><i></i></div>
+  <img class="mama" src="mama.png">
+  <div class="foods"><img class="yf" src="youfan.png"><img class="jj" src="jijuan.png"></div>
+  <div class="center">
+    <div class="kicker">年節預購中 · 限量手作</div>
+    <h1>榛品食光</h1>
+    <div class="sub">媽媽的手藝 · 古早味灶咖</div>
+    <div class="chips"><span>招牌油飯</span><span>手工雞捲</span></div>
+  </div>
+</body></html>
