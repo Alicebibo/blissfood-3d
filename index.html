@@ -108,6 +108,10 @@
   .contact .ln{display:flex;align-items:center;gap:7px;background:rgba(30,16,8,.72);border:1px solid rgba(233,194,122,.35);border-radius:999px;padding:6px 12px;
     font-size:13px;color:#f3e2b8;font-weight:700;letter-spacing:1px;pointer-events:auto;}
   .contact .ln svg{flex:none;}
+  .contact a.ln{text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,transform .2s;}
+  .contact a.ln:hover{background:rgba(70,36,14,.9);border-color:#e9c27a;transform:translateY(-2px);}
+  .contact .ln.fb:hover{background:#1877F2;border-color:#8fb8ff;color:#fff;}
+  .contact .ln .go{font-size:12px;opacity:.75;margin-left:-2px;}
 
   @media(max-width:560px){
     .topbar .brand .nm{font-size:21px;} .topbar .seal{font-size:13px;padding:6px 11px;}
@@ -159,8 +163,8 @@
 </div>
 
 <div class="contact">
-  <div class="ln">📞 0903-973-032</div>
-  <div class="ln"><svg width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M15.6 12.9l.55-3.5h-3.35V7.1c0-.96.47-1.9 1.98-1.9h1.53V2.24S15 2 13.7 2c-2.5 0-4.13 1.51-4.13 4.25V9.4H6.5v3.5h3.07V21h3.78v-8.1z"/></svg>FB 榛品食光</div>
+  <a class="ln" href="tel:0903973032">📞 0903-973-032</a>
+  <a class="ln fb" href="https://www.facebook.com/blissfood888" target="_blank" rel="noopener" title="開啟榛品食光 Facebook 粉絲專頁"><svg width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M15.6 12.9l.55-3.5h-3.35V7.1c0-.96.47-1.9 1.98-1.9h1.53V2.24S15 2 13.7 2c-2.5 0-4.13 1.51-4.13 4.25V9.4H6.5v3.5h3.07V21h3.78v-8.1z"/></svg>FB 榛品食光<span class="go">↗</span></a>
 </div>
 
 <div class="dock" id="dock"></div>
