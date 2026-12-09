@@ -112,6 +112,7 @@
   .contact a.ln:hover{background:rgba(70,36,14,.9);border-color:#e9c27a;transform:translateY(-2px);}
   .contact .ln.fb:hover{background:#1877F2;border-color:#8fb8ff;color:#fff;}
   .contact .ln .go{font-size:12px;opacity:.75;margin-left:-2px;}
+  .contact .ln.tel .ic{color:#ff8f7a;}
 
   @media(max-width:560px){
     .topbar .brand .nm{font-size:21px;} .topbar .seal{font-size:13px;padding:6px 11px;}
@@ -137,6 +138,8 @@
     .side button .lab,.contact .ln .tx,.contact .ln .go{display:none;}
     .side button svg{width:23px;height:23px;}
     .contact .ln{background:rgba(58,33,18,.86);border:1.5px solid #9c6b2f;box-shadow:0 4px 12px rgba(0,0,0,.3);font-size:18px;}
+    .contact .ln.tel{background:#c8392b;border-color:#ffd59a;color:#fff;}   /* 實機上深色底太不明顯：改成招牌紅底＋白色話筒 */
+    .contact .ln.tel .ic{width:21px;height:21px;color:#fff;}
     .contact .ln.fb{background:#1877F2;border-color:#8fb8ff;}
     .contact .ln.fb svg{width:22px;height:22px;}
     .contact a.ln:active,.side button:active{transform:scale(.92);}
@@ -172,7 +175,7 @@
 </div>
 
 <div class="contact">
-  <a class="ln tel" href="tel:0903973032" aria-label="撥打預購專線 0903-973-032"><span class="ic">📞</span><span class="tx">0903-973-032</span></a>
+  <a class="ln tel" href="tel:0903973032" aria-label="撥打預購專線 0903-973-032"><svg class="ic" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span class="tx">0903-973-032</span></a>
   <a class="ln fb" href="https://www.facebook.com/blissfood888" target="_blank" rel="noopener" title="開啟榛品食光 Facebook 粉絲專頁"><svg width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M15.6 12.9l.55-3.5h-3.35V7.1c0-.96.47-1.9 1.98-1.9h1.53V2.24S15 2 13.7 2c-2.5 0-4.13 1.51-4.13 4.25V9.4H6.5v3.5h3.07V21h3.78v-8.1z"/></svg><span class="tx">FB 榛品食光</span><span class="go">↗</span></a>
 </div>
 
